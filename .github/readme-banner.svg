@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="ANONADDA banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1033"/>
+      <stop offset="1" stop-color="#6D28D9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.35" r="0.55">
+      <stop offset="0" stop-color="#F0ABFC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#F0ABFC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="34" fill="url(#glow)"/>
+  <circle cx="1120" cy="-70" r="190" fill="#67E8F9" opacity="0.13"/>
+  <circle cx="35" cy="380" r="170" fill="#F0ABFC" opacity="0.12"/>
+  <rect x="790" y="72" width="250" height="118" rx="42" fill="#F0ABFC" opacity="0.92"/><path d="M855 190 L835 238 L905 190" fill="#F0ABFC"/><rect x="850" y="205" width="230" height="96" rx="38" fill="#67E8F9" opacity="0.92"/><path d="M1015 301 L1040 340 L955 301" fill="#67E8F9"/><circle cx="855" cy="131" r="13" fill="#1E1033"/><circle cx="915" cy="131" r="13" fill="#1E1033"/><circle cx="975" cy="131" r="13" fill="#1E1033"/>
+  <text x="64" y="72" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5" fill="#F0ABFC">YASH DASHRATH</text>
+  <text x="62" y="158" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-1" fill="#FFFFFF">ANONADDA</text>
+  <text x="64" y="208" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="600" fill="#FFFFFF" opacity="0.92">A student community with no real names.</text>
+  <text x="64" y="250" font-family="Arial, Helvetica, sans-serif" font-size="22" font-style="italic" fill="#67E8F9">Your handle. Your voice.</text>
+  <rect x="64" y="282" width="190" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="159.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Pseudonymous</text><rect x="268" y="282" width="112" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="324.0" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Campus</text><rect x="394" y="282" width="151" height="38" rx="19" fill="#FFFFFF" opacity="0.14"/><text x="469.5" y="307" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Community</text>
+</svg>

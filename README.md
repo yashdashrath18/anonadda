@@ -1,4 +1,6 @@
-# AnonAdda — A student community with no real names
+<p align="center">
+  <img src=".github/readme-banner.svg" alt="Anonadda banner" width="100%">
+</p>
 
 AnonAdda is a pseudonymous student community prototype. Your identity is a handle you choose, never your real name.
 
