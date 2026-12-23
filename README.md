@@ -21,6 +21,8 @@ AnonAdda is a pseudonymous student community prototype. Your identity is a handl
 
 Working prototype, built November 2026. No real email verification. It starts empty: no seeded users, posts, or messages.
 
+23 Dec 2026: privacy and empty-state review. Handle-only identity verified, no real name or contact fields, message requests gated, empty feed/blogs/chats/search states checked with no seeded content. Blocked handles now also disappear from search, including their posts, blogs and communities. One follow-up logged: branch/year need an anonymity warning. Tests 15/15. Phone test pending.
+
 ## Showcase only
 
 This repository is a showcase. It contains no source code and no build files, and nothing here is open source. The screenshot(s) above are showcase images only. See NOTICE.md.
